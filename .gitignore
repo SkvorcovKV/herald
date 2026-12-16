@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.sys
+
+# PyInstaller / сборка
+/build/
+dist/
+*.spec
+*.exe
+
+# ОС
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Данные пользователя (вне репозитория, %APPDATA%\Gerald\)
+*.db
+/projects/
+/library/
+/logs/
