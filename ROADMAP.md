@@ -16,10 +16,10 @@
 ### Этап 0. Окружение — 🔄
 - [☑] 0.1. Структура репозитория по разделу 5.2 ТЗ; `.gitignore` (Python, PyInstaller, `.venv`, `__pycache__`, `build/`, `dist/`, `*.exe`), `LICENSE` (MIT), `README.md` *(Этап 0 ТЗ)*
 - [☑] 0.2. Виртуальное окружение; `requirements.txt` с точными версиями: fastapi, uvicorn, cairosvg, cairocffi, pillow, pystray *(Этап 0, 5.5.6)*
-- [🔄] 0.3. Smoke-тест: сервер поднимается на Python 3.14.3, cairosvg рендерит тестовый SVG в PNG; прогон на чистой Windows 10 VM без установленного GTK-рантайма *(Этап 0, раздел 12)*
-- [☐] 0.4. Pre-commit: black, isort, ruff, mypy (базовый уровень) *(5.5.3)*
+- [🔄] 0.3. Smoke-тест: сервер поднимается на Python 3.14.3, cairosvg рендерит тестовый SVG в PNG; проверка выполняется бандлом `dist\herald.exe --selftest` на чистой Windows 10 VM заказчиком (критерии 0.3 и 0.6 закрываются одним прогоном бандла) *(Этап 0, раздел 12)*
+- [☑] 0.4. Pre-commit: black, isort, ruff, mypy (базовый уровень) *(5.5.3)*
 - [☑] 0.5. Подключение remote GitHub `SkvorcovKV`, защита `main` *(5.5.1)*
-- [🔄] 0.6. Тестовый one-file бандл PyInstaller + runtime-hook (копирование DLL Cairo в `_MEIPASS`, установка PATH внутри хука); прогон smoke-теста на чистой Windows 10 VM без GTK *(Этап 0, буфер 2 дня)*
+- [🔄] 0.6. Тестовый one-file бандл PyInstaller + runtime-hook (копирование DLL Cairo в `_MEIPASS`, установка PATH внутри хука); прогон бандла с `--selftest` на чистой Windows 10 VM без GTK заказчиком *(Этап 0, буфер 2 дня)*
 
 Критерий приёмки этапа: smoke-тест зелёный на чистой VM; requirements.txt зафиксирован; .gitignore, LICENSE, README.md в репозитории.
 

@@ -38,8 +38,16 @@ def test_smoke_stage0() -> None:
 
     # Запускаем uvicorn как дочерний процесс
     proc = subprocess.Popen(
-        [sys.executable, "-m", "uvicorn", "herald.app.server.routes:app",
-         "--host", HOST, "--port", str(port)],
+        [
+            sys.executable,
+            "-m",
+            "uvicorn",
+            "herald.app.server.routes:app",
+            "--host",
+            HOST,
+            "--port",
+            str(port),
+        ],
         cwd=str(Path(__file__).resolve().parent.parent.parent),
         stdout=subprocess.PIPE,
         stderr=subprocess.PIPE,

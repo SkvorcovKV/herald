@@ -57,9 +57,7 @@ def run_selftest() -> int:
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(
-        prog="herald", description="Герольд — конструктор гербов"
-    )
+    parser = argparse.ArgumentParser(prog="herald", description="Герольд — конструктор гербов")
     parser.add_argument(
         "--selftest",
         action="store_true",
