@@ -1,13 +1,20 @@
 from __future__ import annotations
 
+import sys
+from pathlib import Path
+
 from fastapi import FastAPI
 from fastapi.responses import FileResponse
 from fastapi.staticfiles import StaticFiles
-from pathlib import Path
 
 app = FastAPI(title="Герольд", version="1.0.0")
 
-STATIC_DIR = Path(__file__).resolve().parent.parent / "static"
+if getattr(sys, "frozen", False):
+    BASE_DIR = Path(sys._MEIPASS)
+    STATIC_DIR = BASE_DIR / "herald" / "app" / "static"
+else:
+    BASE_DIR = Path(__file__).resolve().parent.parent
+    STATIC_DIR = BASE_DIR / "static"
 
 app.mount("/static", StaticFiles(directory=str(STATIC_DIR)), name="static")
 
